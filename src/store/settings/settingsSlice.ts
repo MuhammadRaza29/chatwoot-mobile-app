@@ -20,8 +20,8 @@ interface SettingsState {
   pushToken: string;
 }
 const initialState: SettingsState = {
-  baseUrl: 'app.channelx.au',
-  installationUrl: 'https://app.channelx.au/',
+  baseUrl: '',
+  installationUrl: '',
   uiFlags: {
     isSettingUrl: false,
     isUpdating: false,
@@ -37,7 +37,7 @@ const initialState: SettingsState = {
     selected_push_flags: [],
     user_id: 0,
   },
-  webSocketUrl: 'wss://app.channelx.au/cable',
+  webSocketUrl: '',
   theme: 'system',
   version: '',
   pushToken: '',
