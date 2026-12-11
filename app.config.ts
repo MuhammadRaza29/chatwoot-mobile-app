@@ -2,16 +2,16 @@ import { ConfigContext, ExpoConfig } from 'expo/config';
 
 export default ({ config }: ConfigContext): ExpoConfig => {
   return {
-    name: 'ChannelX',
+    name: 'ChannelX Enterprise',
     slug: process.env.EXPO_PUBLIC_APP_SLUG || 'channelx-mobile',
     version: '4.11.4',
     orientation: 'portrait',
     icon: './assets/icon.png',
     userInterfaceStyle: 'automatic',
-    scheme: 'channelxapp',
+    scheme: 'channelxenterprise',
     ios: {
       supportsTablet: true,
-      bundleIdentifier: 'au.channelx.app',
+      bundleIdentifier: 'au.localcom.channelx.enterprise',
       infoPlist: {
         NSCameraUsageDescription:
           'This app requires access to the camera to upload images and videos.',
@@ -31,7 +31,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
     },
     android: {
       adaptiveIcon: { foregroundImage: './assets/adaptive-icon.png', backgroundColor: '#ffffff' },
-      package: 'au.channelx.app',
+      package: 'au.localcom.channelx.enterprise',
       permissions: [
         'android.permission.CAMERA',
         'android.permission.RECORD_AUDIO',
@@ -61,7 +61,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
           action: 'VIEW',
           data: [
             {
-              scheme: 'channelxapp',
+              scheme: 'channelxenterprise',
             },
           ],
           category: ['BROWSABLE', 'DEFAULT'],
