@@ -42,13 +42,13 @@ import { selectTheme } from '@/store/settings/settingsSelectors';
 import { SheetRef } from '@/components-next/common/sheet/Sheet';
 import { Sheet } from '@/components-next/common/sheet/Sheet';
 import { UserAvatar } from './components/UserAvatar';
+import { ChannelXMark } from '@/screens/call/components/ChannelXMark';
 
 import { LANGUAGES } from '@/constants';
 import { useRefsContext } from '@/context';
 import {
   AppearanceIcon,
   ChatIcon,
-  ChannelXIcon,
   NotificationIcon,
   PhoneOutlineIcon,
   SwitchIcon,
@@ -363,7 +363,7 @@ const SettingsScreen = () => {
     {
       hasChevron: true,
       title: i18n.t('SETTINGS.CHAT_WITH_US'),
-      icon: <ChannelXIcon />,
+      icon: <ChannelXMark size={24} />,
       subtitle: '',
       subtitleType: 'light',
       onPressListItem: () => toggleWidget(true),
